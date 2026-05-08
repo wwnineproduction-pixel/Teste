@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Vídeo IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Gerador de Vídeo IA</h1>
+            <p>Transforme títulos em roteiros virais instantaneamente.</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <input type="text" id="videoTitle" placeholder="Digite o título do vídeo (ex: 5 benefícios da Chia)...">
+                <button id="generateBtn">Gerar Roteiro</button>
+            </div>
+
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <p>Gerando roteiro estratégico...</p>
+            </div>
+
+            <div id="resultContainer" class="hidden">
+                <div class="result-header">
+                    <h3>Roteiro Gerado</h3>
+                    <button id="copyBtn">Copiar</button>
+                </div>
+                <pre id="output"></pre>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
